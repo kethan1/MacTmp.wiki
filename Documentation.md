@@ -1,1 +1,1 @@
-<h1 style="text-align: center;"># MacTmp Documentation</h1>
+# MacTmp Documentation
